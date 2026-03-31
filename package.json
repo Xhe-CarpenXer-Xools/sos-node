@@ -1,0 +1,24 @@
+{
+  "name": "sovereign-os",
+  "version": "9.1.0",
+  "description": "Sovereign OS — Node anchor peer with WebSocket browser hub. Same mesh protocol over TCP and WS.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "sovereign": "src/index.js"
+  },
+  "scripts": {
+    "start":   "node src/index.js",
+    "daemon":  "node src/index.js --daemon",
+    "no-hub":  "node src/index.js --no-hub",
+    "id-gen":  "node src/index.js --id-gen"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "keywords": ["decentralized", "p2p", "sovereign", "websocket", "browser-node"],
+  "license": "SEE LICENSE IN LICENSE-COMMUNITY"
+}
